@@ -42,4 +42,3 @@ It uses the MASS package. `Motor_OD_Model.xlsx` holds the Excel summary and calc
 - **Model:** no interactions between rating factors, and IDV is not used as a variable.
 - **Uncertainty:** the simulation covers random variation only, not uncertainty in the estimates.
 - **Time value:** reserves are not discounted.
-```
