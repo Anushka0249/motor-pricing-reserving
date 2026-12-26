@@ -1,6 +1,4 @@
-Open `README.md` on GitHub, click the **pencil icon**, select all the old text, delete it, paste this and click **Commit changes**.
 
-```markdown
 # Motor Own Damage: Reserving, Pricing and Risk
 
 Personal project in R and Excel. All data is synthetic.
